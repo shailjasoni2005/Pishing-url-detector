@@ -1,0 +1,107 @@
+/* style.css */
+
+/* 1. BASE STYLES AND FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f7f6; /* Very light grey background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333333; /* Dark title text */
+    font-weight: 700;
+    margin-bottom: 30px;
+    text-align: center;
+    font-size: 2em;
+}
+
+/* 2. THE CARD CONTAINER */
+.detector-card {
+    background: #ffffff; /* White card background */
+    padding: 40px;
+    border-radius: 12px;
+    /* Soft, modern shadow */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); 
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 3. INPUT AND BUTTON GROUP */
+.form-group {
+    display: flex;
+    width: 90%; 
+    max-width: 600px; 
+    margin-bottom: 30px; /* Space below the form */
+}
+
+input[type="url"] {
+    flex-grow: 1; 
+    padding: 12px 15px;
+    font-size: 18px;
+    border: 1px solid #ced4da; /* Light border */
+    border-right: none; /* Hide border to blend with button */
+    border-radius: 8px 0 0 8px; /* Rounded left corner only */
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input[type="url"]:focus {
+    border-color: #9933FF; /* Highlight focus with a purple shade */
+    box-shadow: 0 0 0 0.2rem rgba(106, 13, 173, 0.25);
+}
+
+button[type="submit"] {
+    padding: 12px 25px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #6A0DAD; /* Primary PURPLE color */
+    color: white;
+    border: 1px solid #6A0DAD; /* Solid border matching color */
+    border-radius: 0 8px 8px 0; /* Rounded right corner only */
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: #580c8e; /* Slightly darker purple on hover */
+    border-color: #580c8e;
+}
+
+/* 4. RESULTS DISPLAY (Color-Coded) */
+.result-display {
+    width: 90%;
+    margin-top: 10px;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 1.2em;
+    font-weight: 600;
+    text-align: center;
+    display: block; /* Ensures it takes full width for the background */
+}
+
+/* SAFE Result (Green/Success) */
+.safe {
+    /* Trustworthy Green */
+    background-color: #D4EDDA; 
+    color: #155724; 
+    border: 1px solid #C3E6CB;
+}
+
+/* PHISHING Result (Red/Warning) */
+.phishing {
+    /* Alarm Red */
+    background-color: #F8D7DA; 
+    color: #721C24; 
+    border: 1px solid #F5C6CB;
+}

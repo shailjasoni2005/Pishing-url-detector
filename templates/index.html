@@ -2,13 +2,18 @@
 <html>
 <head>
     <title>Phishing URL Detector</title>
+    <link rel="stylesheet" href="../static/style.css">
 </head>
 <body>
+    <divclass="detector-card">
     <h1>Phishing URL Detector</h1>
     <form method="post">
+        <div class="form-group">
         <input type="text" name="url" placeholder="Enter URL" required>
         <button type="submit">Check</button>
+        </div>
     </form>
+    </div>
     {% if result %}
         <h2>{{ result }}</h2>
     {% endif %}
